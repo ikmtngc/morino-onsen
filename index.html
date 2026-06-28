@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>温泉</title>
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="wrapper">
+            <h1 class="logo"><img src="./img/logo.png" alt="">
+            </h1>
+            <nav class="menu">
+                <ul class="nav-menu">
+                    <li><a href="#concept">コンセプト</a></li>
+                    <li><a href="#room">客室</a></li>
+                    <li><a href="#property">施設</a></li>
+                    <li><a href="#form">問い合わせ</a></li>
+                </ul>
+            </nav>
+            <div class="btn">
+                <a href="" class="btn1">空室を検索する</a>
+                <a href="" class="btn2">予約はこちら</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="mainvisual">
+            <h2>自然に囲まれた中で過ごす、<br>ひとときの安らぎ</h2>
+        </section>
+        <section id="concept" class="inner">
+            <p class="concept-title">森の中の、もうひとつのわたし時間</p>
+            <div class="concept-contents">
+                <div class="concept-img">
+                    <img src="./img/温泉画像1.png" alt="">
+                    <p class="concept-txt">
+                        木々に囲まれ、自然と共に過ごす滞在体験
+                    </p>
+                </div>
+                <div class="concept-img">
+                    <img src="./img/温泉画像2.png" alt="">
+                    <p class="concept-txt">
+                        すべての部屋に温泉付き。五感で癒される空間
+                    </p>
+                </div>
+                <div class="concept-img">
+                    <img src="./img/温泉画像3.png" alt="">
+                    <p class="concept-txt">
+                        高級感と素朴さの絶妙なバランス
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section id="room" class="inner">
+            <div class="section-title">
+                <h2>お部屋</h2>
+                <p class="section-txt">
+                    全室に温泉を備えた、静寂のプライベート空間。<br>
+    木々の気配とともに、深いやすらぎの時間をお過ごしください。
+                </p>
+            </div>
+            <div class="mainroom">
+                <img id="main-display" src="" alt="表示中の画像">
+            </div>
+            <div class="thumbnails">
+                <img src="./img/お部屋画像2.png" alt="" onclick="changeImage(this.src)">
+                <img src="./img/お部屋画像3.png" alt="" onclick="changeImage(this.src)">
+                <img src="./img/お部屋画像4.png" alt="" onclick="changeImage(this.src)">
+            </div>
+            <div class="row">
+                <a class="moreLink" href="rooms.html">
+                    <div class=" moreLinkText">詳しく見る
+                        <div class="lineArrow"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+        <section id="property" class="inner">
+            <div class="section-title">
+                <h2>施設紹介</h2>
+                <p class="section-txt">
+                    自然と調和する美しさの中で、<br>湯・食・憩を愉しむ上質な時間を。
+                </p>
+            </div>
+            <div class="property-contents">
+                <div class="property-content">
+                    <img src="./img/施設画像1.png" alt="">
+                    <p class="property-txt">
+                        自然に面した大浴場・個室温泉
+                    </p>
+                </div>
+                <div class="property-content">
+                    <img src="./img/施設画像2.png" alt="">
+                    <p class="property-txt">
+                        新鮮地元食材を使用したお料理
+                    </p>
+                </div>
+                <div class="property-content">
+                    <img src="./img/施設画像3.png" alt="">
+                    <p class="property-txt">
+                        ご宿泊のお客様用ラウンジ・テラス
+                    </p>
+                </div>
+            </div>
+            <div class="row">
+                <a class="moreLink" href="">
+                    <div class=" moreLinkText">詳しく見る
+                        <div class="lineArrow"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+        <section id="form" class="inner">
+            <h2 class="concept-title">ご予約・お問い合わせ</h2>
+            <form action="" method="post">
+                <label for="name">お名前（必須）</label>
+                <input type="text" id="name">
+                <label for="mail">メールアドレス（必須）</label>
+                <input type="text" id="mail">
+                <label for="phone">お電話番号（任意）</label>
+                <input type="text" id="phone">
+                <label for="date">ご希望の宿泊日・人数（必須）</label>
+                <input type="text" id="date">
+                <label for="textarea">ご質問・ご要望（任意）</label>
+                <textarea name="" id=""></textarea>
+                <input class="form-btn" type="button" value="予約する">
+            </form>
+        </section>
+    </main>
+    <footer>
+        <section class="footer inner">
+            <div class="footer-left">
+                <img class="footer-logo" src="./img/logo.png" alt="">
+                <p>アクセス</p>
+                <p>住所：東京都千代田区丸の内一丁目9番1号</p>
+                <ul class="sns">
+                <li>
+                    <a href="#">
+                        <img src="./img/Vector.png" alt="">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="./img/Vector2.png" alt="">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="./img/Vector3.png" alt="">
+                    </a>
+                </li>
+                </ul>
+                <p>お知らせ</p>
+                <p>利用規約・プライバシーポリシー</p>
+            </div>
+            <div class="footer-right">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.7924977597104!2d139.76915879999999!3d35.682111!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bfea85c6919%3A0x1532fcced443d175!2z44CSMTAwLTY3MDEg5p2x5Lqs6YO95Y2D5Luj55Sw5Yy65Li444Gu5YaF77yR5LiB55uu77yZ4oiS77yR!5e0!3m2!1sja!2sjp!4v1779514625364!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+        <p class="copy">MORINO（&copy;モリノグループ）</p>
+    </footer>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
